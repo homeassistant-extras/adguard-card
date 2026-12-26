@@ -1,3 +1,4 @@
+import { localizeUnit } from '@common/localize-unit';
 import {
   actionHandler,
   handleClickAction,
@@ -29,7 +30,7 @@ export const createAdditionalStat = (
       .actionHandler=${actionHandler(config)}
     >
       <ha-state-icon .hass=${hass} .stateObj=${entity}></ha-state-icon>
-      ${stateDisplay(hass, entity)}
+      ${stateDisplay(hass, localizeUnit(hass, entity))}
     </div>
   `;
 };

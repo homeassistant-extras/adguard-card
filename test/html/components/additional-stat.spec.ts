@@ -114,6 +114,22 @@ describe('additional-stat.ts', () => {
     expect(stateDisplayStub.firstCall.args[1]).to.equal(mockEntity);
   });
 
+  it('should pass the translated unit to the state display', async () => {
+    mockHass = { ...mockHass, language: 'de' } as HomeAssistant;
+    mockEntity.attributes.unit_of_measurement = 'requests';
+
+    const result = createAdditionalStat(
+      mockHass,
+      mockElement,
+      mockConfig,
+      mockEntity,
+    );
+    await fixture(result as TemplateResult);
+
+    const displayed = stateDisplayStub.firstCall.args[1];
+    expect(displayed.attributes.unit_of_measurement).to.equal('Anfragen');
+  });
+
   it('should attach action handlers to the element', async () => {
     const result = createAdditionalStat(
       mockHass,
