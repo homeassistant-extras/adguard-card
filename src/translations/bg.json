@@ -19,7 +19,10 @@
       "minutes": "минути",
       "minute": "минута",
       "hours": "часове",
-      "hour": "час"
+      "hour": "час",
+      "queries": "queries",
+      "requests": "requests",
+      "rules": "rules"
     },
     "ui": {
       "partial": "Частичен"

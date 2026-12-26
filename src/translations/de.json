@@ -19,7 +19,10 @@
       "minutes": "Minuten",
       "minute": "Minute",
       "hours": "Stunden",
-      "hour": "Stunde"
+      "hour": "Stunde",
+      "queries": "Anfragen",
+      "requests": "Anfragen",
+      "rules": "Regeln"
     },
     "ui": {
       "partial": "Teilweise"
