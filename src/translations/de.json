@@ -2,7 +2,7 @@
   "card": {
     "stats": {
       "total_queries": "DNS-Anfragen",
-      "safe_searches": "{number} safe searches",
+      "safe_searches": "{number} sichere Suchen",
       "queries_blocked": "Von Filtern blockiert",
       "list_blocked_queries": "Blockierte Anfragen anzeigen",
       "percentage_blocked": "Prozentual blockiert",
